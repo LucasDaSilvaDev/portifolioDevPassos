@@ -1,0 +1,87 @@
+main{
+  background-image: url(../assets/img/Background_Intro.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.inicio{
+  padding-top: 150px;
+}
+
+.foto-principal{
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+}
+.foto-perfil{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   position: relative;
+}
+
+.apresentacao{
+  text-align: center;
+}
+
+.p-apresentacao{
+  color: #C0C4CE;
+  font-family: "Inconsolata", monospace;
+  font-size: 20px;
+  line-height: 120%;
+  font-weight: 500;
+}
+.p-apresentacao > span{
+  color: #E3646E;
+}
+
+.apresentacao > h1{
+  padding-top: 8px;
+  font-family: "Asap", sans-serif;
+  color: #E2E4E9;
+  font-size: 56px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+.apresentacao > p{
+  padding-top: 20px;
+  color:#878EA1;
+  font-family: "Maven Pro", sans-serif;
+  font-size: 14px;
+  line-height: 140%;
+  font-weight: 500;
+}
+
+.linguagens{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 80px;
+  gap: 16px;
+
+}
+
+.linguagens > figure{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color:#C0C4CE ;
+  background: #292C34;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-family:"Maven Pro", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 500;
+}
+
+.seta{
+  display: flex;
+  justify-content: center;
+  padding-top: 94px;
+  padding-bottom: 57px;
+}
+
+
+
+

@@ -1,0 +1,86 @@
+.contato {
+  background-image: url(../assets/img/Background_Contacts.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+ margin-top: 128px;
+ margin-bottom: 200px;
+}
+
+
+.contatos-sociais {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 350px; /* largura dos cards */
+}
+
+#p-sub{
+  color: #BB72E9;
+    font-family: "Inconsolata", monospace;
+  font-size: 20px;
+  line-height: 120%;
+  font-weight: 500;
+  text-align: center;
+  padding-bottom: 8px;
+}
+
+.texts > h2{
+  text-align: center;
+  color: #E2E4E9;
+    font-family: "Asap", sans-serif;
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: bold;
+  padding-bottom: 8px;
+}
+
+.texts > p{
+   color: #C0C4CE;
+  font-family: "Maven Pro", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 400;
+padding-bottom: 48px;
+}
+
+.contatos-sociais {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 350px; 
+}
+
+.contatos-sociais figure{
+  background-color: #292C34;
+  border: 1px solid #292c34;
+  padding: 15px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: .3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contatos-sociais figure:hover {
+  border-color: #3996DB;
+  transform: translateY(5px);
+}
+
+.contatos-sociais  h4{
+  color: #C0C4CE;
+  font-family: "Maven Pro", sans-serif;
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: 400;
+}
+
+.contatos-sociais a{
+  text-decoration: none;
+}
