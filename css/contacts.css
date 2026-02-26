@@ -84,3 +84,9 @@ padding-bottom: 48px;
 .contatos-sociais a{
   text-decoration: none;
 }
+
+@media (max-width: 768px){
+  .texts > p{
+    text-align: center;
+   }
+}

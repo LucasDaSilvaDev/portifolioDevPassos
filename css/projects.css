@@ -66,3 +66,20 @@
   border: solid #878EA1;
 }
 
+@media (max-width: 768px) {
+  .grid{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  transform: translateX(-80px);
+  }
+  .grid > figure  img{
+  width: 100%;
+
+}
+.grid > figure{
+  width: 250px;
+  height: 250px;
+  background: #292C34;  
+}
+
+}

@@ -4,8 +4,9 @@
   box-sizing: border-box;
 }
 
-body{
-  background-color:#16181d
+body,html{
+  background-color:#16181d;
+  overflow-x: hidden;
 }
 
 .container{

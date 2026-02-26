@@ -63,3 +63,11 @@ color: #E3646E;
 #dev-ops h4{
   padding-top: 35px;
 }
+
+@media (max-width: 768px) {
+.servicos-img{
+  display: grid;
+ grid-template-columns: repeat(1fr, 1);
+}
+
+}
